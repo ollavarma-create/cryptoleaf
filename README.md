@@ -79,6 +79,30 @@ The GUI has **Image**, **Batch**, **Audio**, and **About** tabs. It also provide
 - **Metadata warning:** image EXIF data may disclose location, device and capture time. Encryption of the embedded message does not encrypt or sanitize metadata. Inspect or strip metadata separately before sharing.
 - See [Robust mode testing guide](docs/ROBUST_TESTING.md) for reproducible tests and reporting.
 
+## Real-world robustness: Facebook and WhatsApp field test
+
+A field test documented on 4 December 2026 demonstrated that an encrypted Christmas poem embedded with Cryptoleaf survived JPEG encoding and subsequent image processing by Facebook and WhatsApp. The image was uploaded to Facebook, downloaded to a mobile phone, sent via WhatsApp, and successfully decoded in Cryptoleaf.
+
+| Processing stage | Resolution | File size |
+| --- | --- | ---: |
+| Original PNG | 1122 × 1402 | 2,517,167 bytes |
+| Cryptoleaf JPEG | 1024 × 1280 | 423,022 bytes |
+| After Facebook and WhatsApp | 1024 × 1280 | 176,926 bytes |
+
+The final file was approximately 93.0% smaller than the original PNG and 58.2% smaller than the Cryptoleaf JPEG. **The complete encrypted message remained recoverable.**
+
+| Image comparison | PSNR | SSIM (RGB) |
+| --- | ---: | ---: |
+| Original → Cryptoleaf | 33.57 dB | 0.89736 |
+| Cryptoleaf → Facebook + WhatsApp | 31.29 dB | 0.92091 |
+| Original → final image | 30.31 dB | 0.86872 |
+
+The original PNG was resized using Lanczos resampling for the quality comparisons. File-size reduction is not equivalent to information loss: format conversion and initial resizing also contributed. The measurements reflect combined processing effects, not embedding distortion alone; the individual effects of the two platforms were not isolated.
+
+This is empirical evidence that encrypted payloads **can survive substantial lossy image processing in real-world conditions**, not a guarantee of extraction for every carrier, message, platform, or compression setting. It does not establish resistance to steganalysis or apply to the lossless Capacity/LSB mode. Always verify extraction from the final received image.
+
+Read the full case study, including example images and measurement methodology: [A Touch of Paw Magic – When a Christmas Card Became a Steganography Field Test](https://ollavarma-create.github.io/blog/en/posts/cryptoleaf-kertty/).
+
 ## Install from source
 
 Use a supported Python version; **Python 3.11** is the version used by the Linux CI build.
