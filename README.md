@@ -103,6 +103,14 @@ This is empirical evidence that encrypted payloads **can survive substantial los
 
 Read the full case study, including example images and measurement methodology: [A Touch of Paw Magic – When a Christmas Card Became a Steganography Field Test](https://ollavarma-create.github.io/blog/en/posts/cryptoleaf-kertty/).
 
+## Video robustness: December 2026 experiment
+
+The [video robustness study](docs/VIDEO_ROBUSTNESS_STUDY.md) documents a 26-scene music video with separately encrypted Robust-mode messages. All 26 messages were reported recoverable after local H.264 rendering and subsequent local VP9 transcoding (lowest measured container bitrate approximately 1003 kbit/s). Facebook's downloaded 720 × 1280 VP9 stream (453 kbit/s measured video bitrate) yielded 12/26 recoveries; smaller versions yielded none.
+
+A matched cover-video control and image-residual analysis showed greater distortion and higher bitrate for the stego video under the tested conditions. These observations do not establish universal robustness, undetectability, or platform watermarking. Cryptoleaf remains an image-based tool: this experiment extracts still frames from a video rather than embedding directly into a video stream.
+
+See the [study report](docs/VIDEO_ROBUSTNESS_STUDY.md) for the full recovery matrix, methods and limitations.
+
 ## Install from source
 
 Use a supported Python version; **Python 3.11** is the version used by the Linux CI build.
