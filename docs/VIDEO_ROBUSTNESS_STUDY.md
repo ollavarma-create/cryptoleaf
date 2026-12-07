@@ -100,3 +100,7 @@ The investigation emerged from an attempt to create a New Year greeting using th
 - [Cover control](https://www.facebook.com/share/v/1LX8N6npMF/)
 
 The demonstration password is intentionally deferred to the accompanying blog article.
+
+## Reproducibility archive
+
+The original analysis scripts and numerical CSV/JSON outputs are archived in [benchmarks/video_2026-12-07](../benchmarks/video_2026-12-07/README.md).
