@@ -1,0 +1,6 @@
+mode,requested_pct,n,passed,failed,mismatched,pass_pct,mean_seconds
+reference-jpeg,,1,1,0,0,100.0,0.14210604900017643
+center,0,1,1,0,0,100.0,0.15238458600015292
+blocks,5.0,30,24,6,0,80.0,0.5699221867999767
+blocks,10.0,30,0,30,0,0.0,1.8165562855000492
+blocks,15.0,30,0,30,0,0.0,1.6537792502999915

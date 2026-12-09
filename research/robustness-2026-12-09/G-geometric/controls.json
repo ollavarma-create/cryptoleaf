@@ -1,0 +1,68 @@
+[
+  {
+    "mode": "reference-jpeg",
+    "blind": {
+      "status": "PASS",
+      "stage": "complete",
+      "error_type": "",
+      "error": "",
+      "seconds": 0.2131850090008811,
+      "attempts": 1,
+      "width": 1024,
+      "height": 1280
+    },
+    "size": {
+      "status": "PASS",
+      "stage": "complete",
+      "error_type": "",
+      "error": "",
+      "seconds": 0.14716815099745872,
+      "attempts": 1,
+      "width": 1024,
+      "height": 1280
+    },
+    "inverse": {
+      "status": "PASS",
+      "stage": "complete",
+      "error_type": "",
+      "error": "",
+      "seconds": 0.1866556919994764,
+      "attempts": 1,
+      "width": 1024,
+      "height": 1280
+    }
+  },
+  {
+    "mode": "png-roundtrip",
+    "blind": {
+      "status": "PASS",
+      "stage": "complete",
+      "error_type": "",
+      "error": "",
+      "seconds": 0.14644081599908532,
+      "attempts": 1,
+      "width": 1024,
+      "height": 1280
+    },
+    "size": {
+      "status": "PASS",
+      "stage": "complete",
+      "error_type": "",
+      "error": "",
+      "seconds": 0.08682303200112074,
+      "attempts": 1,
+      "width": 1024,
+      "height": 1280
+    },
+    "inverse": {
+      "status": "PASS",
+      "stage": "complete",
+      "error_type": "",
+      "error": "",
+      "seconds": 0.08855330000005779,
+      "attempts": 1,
+      "width": 1024,
+      "height": 1280
+    }
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "mode": "reference-jpeg",
+    "status": "PASS",
+    "seconds": 0.3589318030008144
+  },
+  {
+    "mode": "png-roundtrip",
+    "status": "PASS",
+    "error_type": "",
+    "error": "",
+    "seconds": 0.23094232999937958
+  }
+]

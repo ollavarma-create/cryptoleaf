@@ -1,0 +1,132 @@
+[
+  {
+    "mode": "reference-jpeg",
+    "requested_pct": null,
+    "n": 1,
+    "passed": 1,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.1417018739998639
+  },
+  {
+    "mode": "center",
+    "requested_pct": 0,
+    "n": 1,
+    "passed": 1,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.15474392200030707
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 0.1,
+    "n": 30,
+    "passed": 30,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.1510192452999945
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 0.25,
+    "n": 30,
+    "passed": 30,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.15143957866665309
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 0.5,
+    "n": 30,
+    "passed": 30,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.1460094183000365
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 0.75,
+    "n": 30,
+    "passed": 30,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.1449338686666427
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 1.0,
+    "n": 30,
+    "passed": 30,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.16617737636667396
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 1.5,
+    "n": 30,
+    "passed": 30,
+    "failed": 0,
+    "mismatched": 0,
+    "pass_pct": 100.0,
+    "mean_seconds": 0.18045624516663944
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 2.0,
+    "n": 30,
+    "passed": 23,
+    "failed": 7,
+    "mismatched": 0,
+    "pass_pct": 76.66666666666667,
+    "mean_seconds": 0.45899871203335657
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 2.5,
+    "n": 30,
+    "passed": 1,
+    "failed": 29,
+    "mismatched": 0,
+    "pass_pct": 3.3333333333333335,
+    "mean_seconds": 1.9698496256999836
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 3.0,
+    "n": 30,
+    "passed": 0,
+    "failed": 30,
+    "mismatched": 0,
+    "pass_pct": 0.0,
+    "mean_seconds": 2.053705160566627
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 4.0,
+    "n": 30,
+    "passed": 0,
+    "failed": 30,
+    "mismatched": 0,
+    "pass_pct": 0.0,
+    "mean_seconds": 1.936010999500013
+  },
+  {
+    "mode": "pixels",
+    "requested_pct": 5.0,
+    "n": 30,
+    "passed": 0,
+    "failed": 30,
+    "mismatched": 0,
+    "pass_pct": 0.0,
+    "mean_seconds": 1.8986977142999726
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "study": "E: local overwrite intensity",
+  "commit": "35cbdb775a17359c8042df822f013f13d6931d71",
+  "tracked_worktree_status": "",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "source": "encrypted-original.jpg",
+  "source_sha256": "fc4a4003bfa9f7d4897c4a32f7e8c25bfbce77ab3da444fb88079b4bd084f4c6",
+  "plaintext_bytes": 199,
+  "plaintext_sha256": "636f08e92468d067a04ec7330bd495ed06197dd542467475039b30c68ed8f5dd",
+  "width": 1024,
+  "height": 1280,
+  "blocks": [
+    1
+  ],
+  "levels": [
+    1.5,
+    2.0,
+    2.5
+  ],
+  "fills": [
+    0,
+    8,
+    64,
+    72,
+    128,
+    136,
+    192,
+    200
+  ],
+  "trials": 30,
+  "seed": 20261209,
+  "synthetic_format": "PNG",
+  "mask_method": "Original mask_for; pixels for b=1, blocks otherwise; paired by block, coverage, seed across fills",
+  "luma_method": "BT.601 floating gamma-encoded RGB luma; LL2 proxy = aligned 4x4 mean, not actual decoder coefficient",
+  "ssim_available": true,
+  "script_sha256": "403ef50489c2babdf2cd8121cd054f2bead75a760cf89467d60b037feb570f8d",
+  "helper_sha256": "dca69f5a911cacbbd524f8ffc3248899df84cd088d5ea00d94a414e1a3dbc6f3",
+  "grid_helper_sha256": "954b26916ac928948bb1c74f7249c0d9672678f7149bba1f882f55fdf66ee86e",
+  "baseline_metrics_sha256": {},
+  "planned_damage_trials": 720,
+  "complete": true,
+  "matplotlib": "3.11.2",
+  "scikit_image": "0.26.0",
+  "completed_damage_trials": 720,
+  "controls_passed": 2
+}

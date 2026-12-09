@@ -1,0 +1,107 @@
+{
+  "study": "D: LL2 grid alignment",
+  "commit": "35cbdb775a17359c8042df822f013f13d6931d71",
+  "tracked_worktree_status": "",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "source": "encrypted-original.jpg",
+  "source_sha256": "fc4a4003bfa9f7d4897c4a32f7e8c25bfbce77ab3da444fb88079b4bd084f4c6",
+  "plaintext_bytes": 199,
+  "plaintext_sha256": "636f08e92468d067a04ec7330bd495ed06197dd542467475039b30c68ed8f5dd",
+  "width": 1024,
+  "height": 1280,
+  "block_size": 4,
+  "levels": [
+    5.0,
+    10.0,
+    15.0
+  ],
+  "trials": 30,
+  "seed": 20261209,
+  "fill": 0,
+  "offsets": [
+    {
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "dx": 1,
+      "dy": 0
+    },
+    {
+      "dx": 2,
+      "dy": 0
+    },
+    {
+      "dx": 3,
+      "dy": 0
+    },
+    {
+      "dx": 0,
+      "dy": 1
+    },
+    {
+      "dx": 1,
+      "dy": 1
+    },
+    {
+      "dx": 2,
+      "dy": 1
+    },
+    {
+      "dx": 3,
+      "dy": 1
+    },
+    {
+      "dx": 0,
+      "dy": 2
+    },
+    {
+      "dx": 1,
+      "dy": 2
+    },
+    {
+      "dx": 2,
+      "dy": 2
+    },
+    {
+      "dx": 3,
+      "dy": 2
+    },
+    {
+      "dx": 0,
+      "dy": 3
+    },
+    {
+      "dx": 1,
+      "dy": 3
+    },
+    {
+      "dx": 2,
+      "dy": 3
+    },
+    {
+      "dx": 3,
+      "dy": 3
+    }
+  ],
+  "mask_method": "C4 mask_for + np.roll; periodic wrap; paired by seed and level",
+  "synthetic_format": "PNG",
+  "ssim_available": true,
+  "script_sha256": "954b26916ac928948bb1c74f7249c0d9672678f7149bba1f882f55fdf66ee86e",
+  "helper_sha256": "dca69f5a911cacbbd524f8ffc3248899df84cd088d5ea00d94a414e1a3dbc6f3",
+  "c4_metrics_sha256": "81e6f4a2903833137670ad9e402292d26923673a02777be6ba342e7662e0f7c5",
+  "examples_seed": 20261209,
+  "planned_damage_trials": 1440,
+  "complete": true,
+  "matplotlib": "3.11.2",
+  "scikit_image": "0.26.0",
+  "c4_comparison": {
+    "matched_trials": 90,
+    "expected_trials": 90,
+    "differing_trials": 0
+  },
+  "completed_damage_trials": 1440,
+  "controls_passed": 2
+}

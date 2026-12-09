@@ -1,0 +1,32 @@
+{
+  "rows": {
+    "pilot": 104,
+    "A-local": 343,
+    "B-pixels": 332,
+    "C-block-2": 92,
+    "C-block-4": 92,
+    "C-block-8": 92,
+    "C-block-16": 92,
+    "C-block-32": 92,
+    "C-block-64": 92,
+    "C-block-128": 92,
+    "D-grid": 1440,
+    "E-intensity": 1350,
+    "E2-blocks": 480,
+    "E2-pixels": 720,
+    "F-photometric": 154,
+    "G-geometric": 121
+  },
+  "H_rows": 941,
+  "H_file_hashes_verified": 17,
+  "H_raw_flags": 17683272,
+  "H_raw_linear_cosine_counts_match": true,
+  "H_hard_production_match": 941,
+  "H_FG_comparison_match": 1980,
+  "F_known_size_budget_match": 154,
+  "G_known_geometry_budget_match": 242,
+  "archive_complete": false,
+  "archive_available_bytes": 392806400,
+  "E_script_expected": "403ef50489c2babdf2cd8121cd054f2bead75a760cf89467d60b037feb570f8d",
+  "E_script_available": "ba329f042f7d98bc5e444ff007186e65ada962a2dcb34f230afa67ad38278872"
+}

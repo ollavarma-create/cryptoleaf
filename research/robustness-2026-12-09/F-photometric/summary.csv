@@ -1,0 +1,5 @@
+mode,n,blind_pass,oracle_pass,blind_fail_oracle_pass,blind_pass_oracle_fail,blind_mismatch,oracle_mismatch,blind_pass_values,oracle_pass_values
+offset,81,17,17,0,0,0,0,"[-2.0, -1.0, 0.0, 1.0, 2.0, 3.0, 4.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 32.0, 33.0, 34.0, 35.0]","[-2.0, -1.0, 0.0, 1.0, 2.0, 3.0, 4.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 32.0, 33.0, 34.0, 35.0]"
+gain,21,1,1,0,0,0,0,[1.0],[1.0]
+contrast,21,1,1,0,0,0,0,[1.0],[1.0]
+gamma,31,2,2,0,0,0,0,"[0.95, 1.0]","[0.95, 1.0]"

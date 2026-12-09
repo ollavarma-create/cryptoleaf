@@ -1,0 +1,204 @@
+{
+  "study": "H: Error propagation and decoder diagnostics",
+  "commit": "35cbdb775a17359c8042df822f013f13d6931d71",
+  "tracked_worktree_status": "",
+  "source": "encrypted-original.jpg",
+  "source_sha256": "fc4a4003bfa9f7d4897c4a32f7e8c25bfbce77ab3da444fb88079b4bd084f4c6",
+  "plaintext_bytes": 199,
+  "plaintext_sha256": "636f08e92468d067a04ec7330bd495ed06197dd542467475039b30c68ed8f5dd",
+  "packet_bytes": 261,
+  "packet_sha256": "ff03fbed24f697cc40458ac76961f45bebd6234a3dfebe283d3d8cad4c649a73",
+  "size": [
+    1024,
+    1280
+  ],
+  "delta": 32.0,
+  "repeat": 9,
+  "rs_parity": 8,
+  "seed": 20261209,
+  "local_trials": 30,
+  "mask_sha256_definition": "SHA-256 of row-major boolean mask packed with numpy.packbits, big bit order",
+  "local_conditions": [
+    {
+      "block": 1,
+      "coverage": 1.5,
+      "fill": 0,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 1.5,
+      "fill": 64,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 1.5,
+      "fill": 128,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 2,
+      "fill": 0,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 2,
+      "fill": 64,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 2,
+      "fill": 128,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 2.5,
+      "fill": 0,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 2.5,
+      "fill": 64,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 1,
+      "coverage": 2.5,
+      "fill": 128,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 4,
+      "coverage": 10,
+      "fill": 0,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 4,
+      "coverage": 10,
+      "fill": 0,
+      "dx": 2,
+      "dy": 2
+    },
+    {
+      "block": 4,
+      "coverage": 15,
+      "fill": 0,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 4,
+      "coverage": 15,
+      "fill": 0,
+      "dx": 2,
+      "dy": 2
+    },
+    {
+      "block": 32,
+      "coverage": 10,
+      "fill": 0,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 32,
+      "coverage": 10,
+      "fill": 8,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 32,
+      "coverage": 15,
+      "fill": 0,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 32,
+      "coverage": 15,
+      "fill": 8,
+      "dx": 0,
+      "dy": 0
+    },
+    {
+      "block": 4,
+      "coverage": 15,
+      "fill": 8,
+      "dx": 0,
+      "dy": 0
+    }
+  ],
+  "smoke": false,
+  "python": "3.15.2",
+  "versions": {
+    "numpy": "2.5.5",
+    "Pillow": "13.0.0",
+    "PyWavelets": "1.10.0",
+    "scipy": "1.18.1",
+    "reedsolo": "1.7.0",
+    "pycryptodome": "4.5.0",
+    "matplotlib": "3.11.2",
+    "scikit-image": "0.26.0"
+  },
+  "planned_cases": 941,
+  "completed_cases": 941,
+  "complete": true,
+  "methods": [
+    "hard",
+    "linear",
+    "cosine",
+    "linear_e2",
+    "linear_e4",
+    "linear_e6",
+    "linear_e8",
+    "oracle_header_hard",
+    "oracle_header_linear"
+  ],
+  "method_notes": {
+    "hard": "exact v0.3 hard decision, cross-checked against production decode_at_size",
+    "linear": "sum signed distance-to-boundary confidence",
+    "cosine": "sum cos(pi * LL2 / DELTA)",
+    "linear_eN": "RS8 errors and erasures, N lowest-confidence bytes; CRC and GCM verified",
+    "oracle_header": "known reference header only; diagnostic, not deployable blind method",
+    "best_nonoracle": "union of successful hard, soft and erasure methods at known native size; not blind",
+    "ideal_required_parity": "2 * wrong symbols, theoretical only, new parity changes format and capacity",
+    "authentication": "AES-GCM checked for each distinct candidate ciphertext; cached only after actual check; reference plaintext used to verify outcomes",
+    "independence_model": "equal-rate independent copies, plug-in measured BER per case; deviation is descriptive, not a significance test",
+    "bit_details": "packed raw-copy errors (bit-major order), linear and cosine majority errors vs true reconstructed packet; no packet bits or password stored"
+  },
+  "script_sha256": "31751c8a0312dd7e763e9665c9c604306e34a35ee580819c74fb744296a66fac",
+  "helper_sha256": {
+    "robust_damage_benchmark.py": "dca69f5a911cacbbd524f8ffc3248899df84cd088d5ea00d94a414e1a3dbc6f3",
+    "robust_photometric_benchmark.py": "942fb4f12c31458fd7f81371a26760c4d0b4c85ca1d92c462d2297f6442e5341",
+    "robust_geometric_benchmark.py": "e1314ac61cf5556e463c66ddea94d238636bfaf0ea67806d6b104f2f25e35c09"
+  },
+  "source_code_sha256": {
+    "robust_image.py": "ff69824c5f7b6a7620ef4c1013e946e211f8305c1413a8c606efc5937926ccd1",
+    "robust_packet.py": "8b80c506420f56903c195a458ca81ec5b31e9da1618b90c56b1b94c098cbe634",
+    "crypto_gcm.py": "4680dfaf290973dcf0d2b6b2f3c71deef179132f20f4435a115d1b77164279b8",
+    "robust_service.py": "508ee098fbce46aeee3631b6780b40db10bf7876081f9ddac7627326b19bc97e"
+  },
+  "fg_baseline_comparison": {
+    "n": 1980,
+    "matched": 1980
+  },
+  "elapsed_seconds": 313.64178657199955
+}

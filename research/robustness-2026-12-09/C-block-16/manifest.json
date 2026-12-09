@@ -1,0 +1,27 @@
+{
+  "commit": "35cbdb775a17359c8042df822f013f13d6931d71",
+  "tracked_worktree_status": "",
+  "python": "3.15.2",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "source": "/home/jari/Projects/cryptoleaf/research/password-Kerttu/encrypted-original.jpg",
+  "source_sha256": "fc4a4003bfa9f7d4897c4a32f7e8c25bfbce77ab3da444fb88079b4bd084f4c6",
+  "plaintext_bytes": 199,
+  "plaintext_sha256": "636f08e92468d067a04ec7330bd495ed06197dd542467475039b30c68ed8f5dd",
+  "width": 1024,
+  "height": 1280,
+  "modes": [
+    "blocks"
+  ],
+  "levels": [
+    5.0,
+    10.0,
+    15.0
+  ],
+  "trials": 30,
+  "seed": 20261209,
+  "block_size": 16,
+  "fill": 0,
+  "synthetic_format": "PNG",
+  "ssim_available": true
+}

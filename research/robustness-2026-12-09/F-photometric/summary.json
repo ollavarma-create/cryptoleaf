@@ -1,0 +1,100 @@
+[
+  {
+    "mode": "offset",
+    "n": 81,
+    "blind_pass": 17,
+    "oracle_pass": 17,
+    "blind_fail_oracle_pass": 0,
+    "blind_pass_oracle_fail": 0,
+    "blind_mismatch": 0,
+    "oracle_mismatch": 0,
+    "blind_pass_values": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      32.0,
+      33.0,
+      34.0,
+      35.0
+    ],
+    "oracle_pass_values": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      15.0,
+      16.0,
+      17.0,
+      18.0,
+      19.0,
+      20.0,
+      32.0,
+      33.0,
+      34.0,
+      35.0
+    ]
+  },
+  {
+    "mode": "gain",
+    "n": 21,
+    "blind_pass": 1,
+    "oracle_pass": 1,
+    "blind_fail_oracle_pass": 0,
+    "blind_pass_oracle_fail": 0,
+    "blind_mismatch": 0,
+    "oracle_mismatch": 0,
+    "blind_pass_values": [
+      1.0
+    ],
+    "oracle_pass_values": [
+      1.0
+    ]
+  },
+  {
+    "mode": "contrast",
+    "n": 21,
+    "blind_pass": 1,
+    "oracle_pass": 1,
+    "blind_fail_oracle_pass": 0,
+    "blind_pass_oracle_fail": 0,
+    "blind_mismatch": 0,
+    "oracle_mismatch": 0,
+    "blind_pass_values": [
+      1.0
+    ],
+    "oracle_pass_values": [
+      1.0
+    ]
+  },
+  {
+    "mode": "gamma",
+    "n": 31,
+    "blind_pass": 2,
+    "oracle_pass": 2,
+    "blind_fail_oracle_pass": 0,
+    "blind_pass_oracle_fail": 0,
+    "blind_mismatch": 0,
+    "oracle_mismatch": 0,
+    "blind_pass_values": [
+      0.95,
+      1.0
+    ],
+    "oracle_pass_values": [
+      0.95,
+      1.0
+    ]
+  }
+]
