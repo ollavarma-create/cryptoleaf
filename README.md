@@ -111,6 +111,27 @@ A matched cover-video control and image-residual analysis showed greater distort
 
 See the [study report](docs/VIDEO_ROBUSTNESS_STUDY.md) for the full recovery matrix, methods and limitations.
 
+## Image robustness: December 2026 experimental study
+
+A follow-up [empirical and mathematical study](https://github.com/ollavarma-create/cryptoleaf/blob/research-robustness-2026-12-09/docs/SPATIAL_DAMAGE_STUDY.md), completed on 9 December 2026, investigated spatial damage, Haar DWT grid alignment, QIM parity, photometric and geometric transformations, and decoder error propagation. The published dataset contains 6,629 measurement records (including repeated conditions and controls), with over 17.6 million QIM bit copies analyzed during decoder diagnostics.
+
+| Experiment | Key finding |
+| --- | --- |
+| Random black 32 × 32 block overwrites | Estimated 50% recovery threshold (RD50): 13.78% of image area |
+| Random black single-pixel overwrites | Estimated RD50: 2.18% of image area |
+| Grid alignment | At 10% coverage, aligned 4 × 4 overwrites recovered 30/30 messages; two-axis offsets recovered 0/270 |
+| Additive brightness | A mathematically predicted 16-gray-level periodic response was observed |
+| Geometric transformations | Baseline blind decoding: 21/121; known inverse correction: 117/121 |
+| Alternative decoding methods | Hard voting: 443/941; combined authenticated methods: 520/941 (+17.38% relative) |
+
+These results distinguish signal damage, synchronization loss and limitations of the decoder. They suggest opportunities for a backward-compatible decoder improvement (potential v0.3.1) and future embedding and packet-design research (v0.4). **Neither improvement is implemented by this research release.**
+
+The experiments used one reference image and one fixed 199-byte message. Independent cross-image validation is deferred. Known-size and known-inverse-transform experiments are diagnostic, not measurements of automatic blind recovery. The results are not universal recovery guarantees or evidence of steganographic undetectability.
+
+- [Full technical report](https://github.com/ollavarma-create/cryptoleaf/blob/research-robustness-2026-12-09/docs/SPATIAL_DAMAGE_STUDY.md)
+- [Research figures](https://github.com/ollavarma-create/cryptoleaf/tree/research-robustness-2026-12-09/docs/figures/robustness-2026-12)
+- [Measurement datasets and research release (downloadable archives)](https://github.com/ollavarma-create/cryptoleaf/releases/tag/research-robustness-2026-12-09)
+
 ## Install from source
 
 Use a supported Python version; **Python 3.11** is the version used by the Linux CI build.
